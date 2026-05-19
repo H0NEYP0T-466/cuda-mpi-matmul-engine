@@ -1,0 +1,12 @@
+ CPU Sequential uses i-j-k:
+  for i
+    for j
+      for k
+        sum += A[i][k] * B[k][j]    ← B accessed column-wise (stride N) → CACHE MISS
+
+  OpenMP CPU uses i-k-j:
+  for i                    ← parallelized across threads
+    for k
+      a_ik = A[i][k]       ← hoist out of inner loop
+      for j
+        C[i][j] += a_ik * B[k][j]   ← B accessed row-wise (stride 1) ← CACHE HIT
