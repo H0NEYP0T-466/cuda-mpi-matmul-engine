@@ -354,6 +354,26 @@ Generated from `results/timings.csv` via `python3 scripts/benchmark.py`.
 
 *Estimated cost per run in milli-dollars for AWS EC2 c5.large instances ($0.085/hr). Lower is better.*
 
+### 7️⃣ Master Execution Time Comparison
+![Master Execution Time](results/charts/7_master_exec_time.png)
+
+*Consolidated execution time comparison across all implementations and matrix sizes, highlighting the performance gap between CPU, CUDA, OpenMP, and MPI modes.*
+
+### 8️⃣ Master GFLOPS Comparison
+![Master GFLOPS](results/charts/8_master_gflops.png)
+
+*Aggregate GFLOPS throughput across all modes, showing how computational intensity scales with matrix size and parallelism strategy.*
+
+### 9️⃣ Speedup Summary
+![Speedup Summary](results/charts/9_speedup_summary.png)
+
+*Overview summary of speedup factors across all parallel implementations relative to the CPU sequential baseline.*
+
+### 🔟 Cost vs Performance Trade-off
+![Cost vs Performance](results/charts/10_cost_vs_perf.png)
+
+*Performance (GFLOPS) plotted against estimated cost per run, helping identify the most cost-efficient configuration for cloud deployments.*
+
 ---
 
 ## ☁️ GPU Benchmarks (Google Colab — T4)
