@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Distributed Matrix Multiplication Engine — CPU · CUDA · OpenMP · MPI">
+</h1>
+
 <!-- markdownlint-disable MD033 MD041 -->
 
 <p align="center">
@@ -25,8 +29,6 @@
   ![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge)
 
 </p>
-
-# 🔢 Distributed Matrix Multiplication Engine
 
 A cloud-enabled high-performance computing framework that implements, benchmarks, and compares **five parallelization strategies** for matrix multiplication: CPU sequential, CUDA naïve, CUDA tiled (shared memory), OpenMP (GPU + CPU), and MPI distributed execution. Designed for reproducible research across local, Docker, Colab, and AWS EC2 environments.
 
@@ -534,4 +536,4 @@ We are committed to providing a welcoming and inclusive experience. Please read 
 
 ---
 
-<p align="center">Made with ❤ by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
+<p align="center">Made with 💚 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
