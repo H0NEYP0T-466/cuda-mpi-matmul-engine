@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">CUDA MPI MatMul Engine</title><desc id="d">A perspective surface of matrix tiles illuminated at an intersecting row and column.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111a15"/><stop offset="1" stop-color="#041c24"/></linearGradient><linearGradient id="tile" x2="1" y2="1"><stop stop-color="#23463b"/><stop offset="1" stop-color="#10272a"/></linearGradient><linearGradient id="lime" x2="1" y2="1"><stop stop-color="#e9ffbb"/><stop offset=".6" stop-color="#9cda53"/><stop offset="1" stop-color="#3f8135"/></linearGradient><linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#c6fcfa"/><stop offset="1" stop-color="#248b98"/></linearGradient><radialGradient id="light"><stop stop-color="#85c145" stop-opacity=".32"/><stop offset="1" stop-color="#85c145" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-<ellipse cx="903" cy="158" rx="320" ry="150" fill="url(#light)"/>
-<g transform="translate(902 26) scale(.88) matrix(1 .47 -1 .47 0 0)">
-<rect x="0" y="0" width="260" height="260" rx="5" transform="translate(10 10)" fill="#071618"/>
-<g fill="url(#tile)" stroke="#5e9586" stroke-width="1.5">
-<rect width="62" height="62"/><rect x="66" width="62" height="62"/><rect x="132" width="62" height="62" fill="url(#cyan)"/><rect x="198" width="62" height="62"/>
-<rect y="66" width="62" height="62"/><rect x="66" y="66" width="62" height="62"/><rect x="132" y="66" width="62" height="62" fill="url(#cyan)"/><rect x="198" y="66" width="62" height="62"/>
-<rect y="132" width="62" height="62" fill="url(#lime)"/><rect x="66" y="132" width="62" height="62" fill="url(#lime)"/><rect x="132" y="132" width="62" height="62" fill="#f5ffe5" stroke="#fff" stroke-width="3"/><rect x="198" y="132" width="62" height="62" fill="url(#lime)"/>
-<rect y="198" width="62" height="62"/><rect x="66" y="198" width="62" height="62"/><rect x="132" y="198" width="62" height="62" fill="url(#cyan)"/><rect x="198" y="198" width="62" height="62"/>
-</g>
-<path d="M0 260H260V280H0Z" fill="#173431"/><path d="M260 0H280V280L260 260Z" fill="#153a38"/>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#edffe3"><text x="65" y="123" font-size="78" letter-spacing="-3">CUDA · MPI</text><text x="64" y="201" font-size="78" letter-spacing="-3">MatMul Engine</text></g><text x="70" y="248" font-family="Arial,sans-serif" font-size="26" fill="#a0d5bb">Parallel matrix multiplication.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Distributed Matrix Multiplication Engine</title><desc>A block row times a block column produces a single output tile.</desc>
+<defs><pattern id="tiles" width="40" height="40" patternUnits="userSpaceOnUse"><path stroke="#111916" stroke-width="7" d="M0 40V0H40" fill="none"/></pattern></defs>
+<path fill="#111916" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="white" font-weight="bold" font-size="63">
+<text x="34" y="113">Distributed</text><text x="34" y="178">Matrix Engine</text>
+<text x="38" y="238" font-size="31" fill="#b5eb70">CUDA · MPI · OpenMP</text></g>
+<g transform="translate(550 70)">
+<path fill="#394c45" d="M0 0h160v160H0zM220 0h160v160H220zM440 0h160v160H440z"/>
+<path fill="#b5eb70" d="M0 40h160v40H0zM300 0h40v160h-40zM520 40h40v40h-40z"/>
+<path fill="url(#tiles)" d="M0 0h600v160H0z"/>
+<path stroke="white" stroke-width="6" d="M175 65l30 30m0-30-30 30M393 71h34m-34 18h34"/>
+</g></svg>
