@@ -6,8 +6,8 @@
 <text x="34" y="113">Distributed</text><text x="34" y="178">Matrix Engine</text>
 <text x="38" y="238" font-size="31" fill="#b5eb70">CUDA · MPI · OpenMP</text></g>
 <g transform="translate(550 70)">
-<path fill="#394c45" d="M0 0h160v160H0zM220 0h160v160H220zM440 0h160v160H440z"/>
-<path fill="#b5eb70" d="M0 40h160v40H0zM300 0h40v160h-40zM520 40h40v40h-40z"/>
+<path fill="#394c45" d="M0 0h160v160H0zM240 0h160v160H240zM440 0h160v160H440z"/>
+<path fill="#b5eb70" d="M0 40h160v40H0zM320 0h40v160h-40zM520 40h40v40h-40z"/>
 <path fill="url(#tiles)" d="M0 0h600v160H0z"/>
-<path stroke="white" stroke-width="6" d="M175 65l30 30m0-30-30 30M393 71h34m-34 18h34"/>
+<path stroke="white" stroke-width="6" d="M185 65l30 30m0-30-30 30M407 71h26m-26 18h26"/>
 </g></svg>
